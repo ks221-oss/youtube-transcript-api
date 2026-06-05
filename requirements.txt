@@ -1,0 +1,13 @@
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+pydantic>=2.7.0
+
+# Audio download
+yt-dlp>=2024.4.9
+imageio-ffmpeg>=0.4.9   # fallback ffmpeg if system ffmpeg unavailable
+
+# Transcription + diarization
+whisperx>=3.1.1
+torch>=2.0.0
+torchaudio>=2.0.0
+pyannote.audio>=3.1.1
